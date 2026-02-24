@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>funky2.shaifbasier.com</title>
+  <meta name="description" content="FUNKY2" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="bg"></canvas>
+
+  <header class="top">
+    <div class="brand">
+      <span class="logo">F2</span>
+      <div>
+        <div class="title">FUNKY²</div>
+        <div class="subtitle">funky2.shaifbasier.com</div>
+      </div>
+    </div>
+
+    <div class="status">
+      <span class="pill">ARCADE</span>
+      <span class="pill ghost" id="clock">--:--</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="left">
+        <div class="kicker">INSERT COIN</div>
+        <h1>Funky² menu<br><span class="accent">with motion</span>.</h1>
+        <p>
+          A quick arcade-like interface with floating tiles, scanlines, and a faux-3D spinner.
+        </p>
+
+        <div class="buttons">
+          <a class="btn primary" href="#arcade">Start</a>
+          <a class="btn" href="#mods">Mods</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><div class="num" id="fps">--</div><div class="lbl">FPS</div></div>
+          <div class="stat"><div class="num" id="combo">0</div><div class="lbl">COMBO</div></div>
+          <div class="stat"><div class="num" id="mode">HOT</div><div class="lbl">MODE</div></div>
+        </div>
+      </div>
+
+      <div class="right" id="arcade">
+        <div class="card">
+          <div class="cardTop">
+            <div class="badge">SPINNER</div>
+            <div class="hint">mouse + click</div>
+          </div>
+
+          <div class="stage" id="stage">
+            <div class="spinner" id="spinner" aria-hidden="true">
+              <div class="tile t1">FUNKY</div>
+              <div class="tile t2">ARCADE</div>
+              <div class="tile t3">NEON</div>
+              <div class="tile t4">GLASS</div>
+              <div class="tile t5">WARP</div>
+              <div class="tile t6">PLAY</div>
+            </div>
+            <div class="scanline"></div>
+          </div>
+
+          <div class="cardBottom">
+            <div class="mini">Score: <strong id="score">000</strong></div>
+            <div class="mini">Lives: <strong>∞</strong></div>
+            <div class="mini">Vibe: <strong>MAX</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mods" class="grid">
+      <div class="panel">
+        <div class="panelBadge">BUTTONS</div>
+        <h2>Actions</h2>
+        <p>Instant feedback, zero consequences.</p>
+        <div class="row">
+          <button class="chip" data-action="boost">BOOST</button>
+          <button class="chip" data-action="glitch">GLITCH</button>
+          <button class="chip" data-action="flip">FLIP</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panelBadge">SLIDERS</div>
+        <h2>Difficulty</h2>
+        <p>These do things. Probably.</p>
+        <div class="knobs">
+          <label>Speed <input type="range" min="0" max="100" value="55" id="kSpeed" /></label>
+          <label>Glow <input type="range" min="0" max="100" value="75" id="kGlow" /></label>
+          <label>Chaos <input type="range" min="0" max="100" value="35" id="kChaos" /></label>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panelBadge">INFO</div>
+        <h2>Deploy</h2>
+        <p class="muted">Static site. Push to GitHub → server pulls.</p>
+        <p class="muted">Repo: <a href="https://github.com/E2MIC/funky2-shaifbasier" target="_blank" rel="noreferrer">E2MIC/funky2-shaifbasier</a></p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="muted">© <span id="year"></span> FUNKY²</div>
+      <div class="muted">arcade mode</div>
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
